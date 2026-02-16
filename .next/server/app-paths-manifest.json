@@ -1,0 +1,5 @@
+{
+  "/products/[vehicle]/[generation]/[category]/[id]/page": "app/products/[vehicle]/[generation]/[category]/[id]/page.js",
+  "/products/[vehicle]/page": "app/products/[vehicle]/page.js",
+  "/page": "app/page.js"
+}
